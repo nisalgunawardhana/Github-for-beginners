@@ -16,12 +16,10 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 
 <!-- Add your introduction below this line -->
 
-### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
-
-
+### Poorna Palihakkara
+- **GitHub Username:** @PoornaPalihakkara
+- **Location:** Matara
+- **Background:** Information Technology Undergraduate
+- **Learning Goals:** Master Git workflows and collaborative development
+- **Fun Fact:** I can hold a plank for more than one minute.
+- **Date Added:** December 1, 2026
